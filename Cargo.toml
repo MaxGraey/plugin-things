@@ -25,8 +25,6 @@ portable-atomic = { version = "1.10", features = ["float", "serde"] }
 raw-window-handle = "0.6"
 
 slint = { git = "https://github.com/slint-ui/slint.git", rev = "077d3b6972afed181b162f10cf9857c00d780abe", default-features = false, features = [
-    "accessibility",
-    "compat-1-2",
     "std"
 ] }
 
